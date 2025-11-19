@@ -34,9 +34,9 @@ class DoodhApp extends StatelessWidget {
             secondary: AppColors.accentColor,
             surface: AppColors.surfaceColor,
             background: AppColors.backgroundColor,
-            tertiary: AppColors.pinkAccent,
-            onPrimary: Colors.white,
-            onSecondary: Colors.white,
+            tertiary: AppColors.yellowAccent,
+            onPrimary: Colors.black,
+            onSecondary: Colors.black,
           ),
           appBarTheme: AppBarTheme(
             backgroundColor: AppColors.backgroundColor,
@@ -60,7 +60,7 @@ class DoodhApp extends StatelessWidget {
           elevatedButtonTheme: ElevatedButtonThemeData(
             style: ElevatedButton.styleFrom(
               backgroundColor: AppColors.primaryColor,
-              foregroundColor: Colors.white,
+              foregroundColor: Colors.black,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(8),
               ),
@@ -68,7 +68,7 @@ class DoodhApp extends StatelessWidget {
           ),
           floatingActionButtonTheme: FloatingActionButtonThemeData(
             backgroundColor: AppColors.primaryColor,
-            foregroundColor: Colors.white,
+            foregroundColor: Colors.black,
           ),
           progressIndicatorTheme: ProgressIndicatorThemeData(
             color: AppColors.primaryColor,
@@ -94,7 +94,7 @@ class DoodhApp extends StatelessWidget {
               }
               return Colors.transparent;
             }),
-            checkColor: MaterialStateProperty.all(Colors.white),
+            checkColor: MaterialStateProperty.all(Colors.black),
           ),
         ),
         home: const SplashScreen(),
