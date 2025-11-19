@@ -34,11 +34,15 @@ class DoodhApp extends StatelessWidget {
             secondary: AppColors.accentColor,
             surface: AppColors.surfaceColor,
             background: AppColors.backgroundColor,
+            tertiary: AppColors.pinkAccent,
+            onPrimary: Colors.white,
+            onSecondary: Colors.white,
           ),
           appBarTheme: AppBarTheme(
             backgroundColor: AppColors.backgroundColor,
             elevation: 0,
             foregroundColor: Colors.white,
+            iconTheme: IconThemeData(color: AppColors.primaryColor),
           ),
           bottomNavigationBarTheme: BottomNavigationBarThemeData(
             backgroundColor: AppColors.surfaceColor,
@@ -61,6 +65,36 @@ class DoodhApp extends StatelessWidget {
                 borderRadius: BorderRadius.circular(8),
               ),
             ),
+          ),
+          floatingActionButtonTheme: FloatingActionButtonThemeData(
+            backgroundColor: AppColors.primaryColor,
+            foregroundColor: Colors.white,
+          ),
+          progressIndicatorTheme: ProgressIndicatorThemeData(
+            color: AppColors.primaryColor,
+          ),
+          switchTheme: SwitchThemeData(
+            thumbColor: MaterialStateProperty.resolveWith((states) {
+              if (states.contains(MaterialState.selected)) {
+                return AppColors.primaryColor;
+              }
+              return Colors.grey;
+            }),
+            trackColor: MaterialStateProperty.resolveWith((states) {
+              if (states.contains(MaterialState.selected)) {
+                return AppColors.accentColor;
+              }
+              return Colors.grey.withOpacity(0.3);
+            }),
+          ),
+          checkboxTheme: CheckboxThemeData(
+            fillColor: MaterialStateProperty.resolveWith((states) {
+              if (states.contains(MaterialState.selected)) {
+                return AppColors.primaryColor;
+              }
+              return Colors.transparent;
+            }),
+            checkColor: MaterialStateProperty.all(Colors.white),
           ),
         ),
         home: const SplashScreen(),

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primaryColor = Color(0xFFBD1400);
-  static const Color accentColor = Color(0xFFFF6B47);
+  static const Color primaryColor = Color(0xFFE91E63);
+  static const Color accentColor = Color(0xFFF48FB1);
   static const Color backgroundColor = Color(0xFF121212);
   static const Color surfaceColor = Color(0xFF1E1E1E);
   static const Color cardColor = Color(0xFF2C2C2C);
@@ -12,4 +12,9 @@ class AppColors {
   static const Color successColor = Color(0xFF4CAF50);
   static const Color warningColor = Color(0xFFFF9800);
   static const Color errorColor = Color(0xFFFF5722);
+  
+  // Additional pink color variations for enhanced theming
+  static const Color pinkLight = Color(0xFFF8BBD9);
+  static const Color pinkDark = Color(0xFFAD1457);
+  static const Color pinkAccent = Color(0xFFFF4081);
 }
